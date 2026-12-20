@@ -37,3 +37,7 @@ jobs:
           ls -la _site/recalls.json || true
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: d
+        uses: actions/deploy-pages@v4
